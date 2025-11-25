@@ -113,7 +113,7 @@ These two ensure:
  Best model saved
  No overfitting
 
-9. Evaluating the Model**
+9. Evaluating the Model
 
 After training:
 
@@ -147,7 +147,7 @@ It uses the model’s previous predictions to keep forecasting.
 This is similar to real-world forecasting (weather, stock, energy demand, etc.).
 
 
-11. SHAP Explainability**
+11. SHAP Explainability
 
 Although optional, the code supports SHAP — a modern AI explainability tool.
 
@@ -165,7 +165,7 @@ This is very useful if you want:
 
 
 
-12. Saving & Reusing the Model**
+12. Saving & Reusing the Model
 
 The system saves:
 
